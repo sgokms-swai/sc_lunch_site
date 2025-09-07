@@ -4,7 +4,7 @@ import datetime
 
 st.set_page_config(layout="centered")  # 페이지 레이아웃을 중앙으로 설정
 
-st.title('🍚 오늘의 급식 메뉴')
+st.title('🍚 오늘의 급식 메뉴 🍚')
 
 # 날짜 입력 위젯
 selected_date = st.date_input(
